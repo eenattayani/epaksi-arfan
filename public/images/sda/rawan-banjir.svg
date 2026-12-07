@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <defs>
+    <linearGradient id="floodSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="mudWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a16207"/>
+      <stop offset="50%" stop-color="#ca8a04"/>
+      <stop offset="100%" stop-color="#854d0e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#floodSky)"/>
+  <!-- Submerged Houses Roofs -->
+  <!-- House 1 -->
+  <polygon points="50,110 90,80 130,110" fill="#dc2626"/>
+  <rect x="60" y="110" width="60" height="30" fill="#f8fafc"/>
+  <!-- House 2 -->
+  <polygon points="150,100 200,65 250,100" fill="#b91c1c"/>
+  <rect x="165" y="100" width="70" height="40" fill="#e2e8f0"/>
+  <!-- House 3 -->
+  <polygon points="280,115 320,85 360,115" fill="#ea580c"/>
+  <rect x="290" y="115" width="60" height="25" fill="#f1f5f9"/>
+  <!-- Trees partially underwater -->
+  <circle cx="140" cy="95" r="22" fill="#15803d"/>
+  <circle cx="265" cy="100" r="18" fill="#166534"/>
+  <!-- Flood Water Surface covering streets and lower walls -->
+  <rect y="125" width="400" height="115" fill="url(#mudWater)" opacity="0.9"/>
+  <!-- Reflection and water waves -->
+  <line x1="40" y1="150" x2="160" y2="150" stroke="#fef08a" stroke-width="2" opacity="0.4"/>
+  <line x1="200" y1="170" x2="350" y2="170" stroke="#fef08a" stroke-width="2" opacity="0.4"/>
+  <line x1="80" y1="195" x2="220" y2="195" stroke="#fef08a" stroke-width="2" opacity="0.4"/>
+</svg>

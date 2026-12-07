@@ -119,15 +119,20 @@
         </div>
     </div>
 
-    <nav class="nav flex-column pt-2 style="padding-bottom:80px">
+    <nav class="nav flex-column pt-2" style="padding-bottom:80px">
 				<span class="text-uppercase px-3 py-2"
 							style="color:#5a8ab0;font-size:.65rem;letter-spacing:.08em">
 						Main Menu
 				</span>
 
+				<a href="{{ route('portal') }}"
+					class="nav-link {{ request()->routeIs('portal') ? 'active' : '' }}">
+						<i class="bi bi-house-door"></i> Beranda Portal SDA
+				</a>
+
 				<a href="{{ route('dashboard') }}"
 					class="nav-link {{ request()->routeIs('dashboard') ? 'active' : '' }}">
-						<i class="bi bi-speedometer2"></i> Dashboard
+						<i class="bi bi-speedometer2"></i> Dashboard Admin
 				</a>
 
 				<a href="{{ route('projects.index') }}"

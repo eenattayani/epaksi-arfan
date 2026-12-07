@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="puGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD700" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    <linearGradient id="puBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  <!-- Background Shape (Bunga Cempaka / Lambang PU) -->
+  <path d="M 50,5 C 65,5 85,20 85,45 C 85,68 68,88 50,95 C 32,88 15,68 15,45 C 15,20 35,5 50,5 Z" fill="url(#puGold)" stroke="#B45309" stroke-width="2.5" />
+  <!-- Inner Circle Blue -->
+  <circle cx="50" cy="46" r="32" fill="url(#puBlue)" stroke="#FBBF24" stroke-width="2" />
+  <!-- Baling-Baling / Roda Gigi PU Icon -->
+  <circle cx="50" cy="46" r="10" fill="#FBBF24" />
+  <!-- Daun Baling Air PU -->
+  <path d="M 50,22 L 54,36 L 46,36 Z" fill="#FBBF24" />
+  <path d="M 50,70 L 54,56 L 46,56 Z" fill="#FBBF24" />
+  <path d="M 26,46 L 40,42 L 40,50 Z" fill="#FBBF24" />
+  <path d="M 74,46 L 60,42 L 60,50 Z" fill="#FBBF24" />
+  <path d="M 33,29 L 44,40 L 39,44 Z" fill="#FBBF24" />
+  <path d="M 67,63 L 56,52 L 61,48 Z" fill="#FBBF24" />
+  <path d="M 67,29 L 56,40 L 61,44 Z" fill="#FBBF24" />
+  <path d="M 33,63 L 44,52 L 39,48 Z" fill="#FBBF24" />
+</svg>

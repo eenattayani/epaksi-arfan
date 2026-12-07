@@ -10,11 +10,14 @@ use App\Http\Controllers\UserController;
 
 require __DIR__.'/auth.php';
 
+// ── Portal Beranda Publik (Sistem Informasi Geospasial SDA) ──
+Route::get('/', [DashboardController::class, 'portal'])
+     ->name('portal');
+
 Route::middleware(['auth'])->group(function () {
 
-    // ── Dashboard & Map Explorer ─────────────────────
-    // Semua role bisa akses
-    Route::get('/', [DashboardController::class, 'index'])
+    // ── Internal Admin Dashboard & Map Explorer ─────────────────────
+    Route::get('dashboard', [DashboardController::class, 'index'])
          ->name('dashboard');
     Route::get('map-explorer', [DashboardController::class, 'mapExplorer'])
          ->name('map.explorer');
@@ -70,29 +73,23 @@ Route::middleware(['auth'])->group(function () {
          ->prefix('projects/{project}/photos')
          ->name('projects.photos.')
          ->group(function () {
-             Route::post('/',          [ProjectPhotoController::class, 'store'])
+             Route::post('/',         [ProjectPhotoController::class, 'store'])
                   ->name('store');
-             Route::delete('/{photo}', [ProjectPhotoController::class, 'destroy'])
+             Route::delete('/{photo}',[ProjectPhotoController::class, 'destroy'])
                   ->name('destroy');
          });
 
-    // ── User Management (admin only) ────────────────
+    // ── Manajemen User (admin only) ─────────────────
     Route::middleware(['role:admin'])
          ->prefix('users')
          ->name('users.')
          ->group(function () {
-             Route::get('/',              [UserController::class, 'index'])
-                  ->name('index');
-             Route::get('/create',        [UserController::class, 'create'])
-                  ->name('create');
-             Route::post('/',             [UserController::class, 'store'])
-                  ->name('store');
-             Route::get('/{user}/edit',   [UserController::class, 'edit'])
-                  ->name('edit');
-             Route::put('/{user}',        [UserController::class, 'update'])
-                  ->name('update');
-             Route::delete('/{user}',     [UserController::class, 'destroy'])
-                  ->name('destroy');
+             Route::get('/',             [UserController::class, 'index'])->name('index');
+             Route::get('/create',       [UserController::class, 'create'])->name('create');
+             Route::post('/',            [UserController::class, 'store'])->name('store');
+             Route::get('/{user}/edit',  [UserController::class, 'edit'])->name('edit');
+             Route::put('/{user}',       [UserController::class, 'update'])->name('update');
+             Route::delete('/{user}',    [UserController::class, 'destroy'])->name('destroy');
          });
 
 });
